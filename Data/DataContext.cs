@@ -26,7 +26,7 @@ namespace CopaHAS.Data
 
           public DbSet<Jogo> TB_JOGOS { get; set; }   
 
-          public DbSet<JogoSelecao    > TB_JOGO_SELECOES { get; set; }       
+          public DbSet<JogoSelecao    > TB_JO { get; set; }       
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -40,9 +40,7 @@ namespace CopaHAS.Data
 
             modelBuilder.Entity<Jogo>().ToTable("TB_JOGOS");
 
-            modelBuilder.Entity<JogoSelecao>().ToTable("TB_JOGO_SELECOES");
-
-
+            modelBuilder.Entity<JogoSelecao>().ToTable("TB_JOGOS_SELECOES");
             //SELECAO
 
             modelBuilder.Entity<Selecao>(entity =>
